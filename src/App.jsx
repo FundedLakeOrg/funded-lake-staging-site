@@ -10,11 +10,13 @@ import CustomCursor from "./Components/CustomCursor";
 //import EmailPopup from "./Components/EmailPopup";
 import ScrollToTopButton from "./Components/ScrollToTopButton";
 import TopBar from "./Components/TopBar";
+import BlackFridayPopup from "./Components/BlackFridayPopup";
 
 function App() {
   return (
     <Router>      
       <CustomCursor />
+      <BlackFridayPopup />
       {/*<EmailPopup />*/}
       <div className="bg-[#06080e]">
         <TopBar />

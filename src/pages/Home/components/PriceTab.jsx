@@ -99,33 +99,31 @@ function PriceTab() {
                     </TabList>
                     <TabPanel className="5K">
                       <OneStepPriceCard />
-                      <PriceTableBtns offerDiscountBtn={true}
-                                limitedTime={true} goalDiscount="20%" couponCode="FL20" newAmount="$35" accountAmt="5K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=99" />
+                      <PriceTableBtns goalDiscount="50%" couponCode="BF2026" oldAmount="$35" newAmount="$17.50" accountAmt="5K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=99" />
                     </TabPanel>
                     <TabPanel className="10K">
                       <OneStepPriceCard />
-                      <PriceTableBtns offerDiscountBtn={true}
-                                limitedTime={true} goalDiscount="20%" couponCode="FL20" newAmount="$75" accountAmt="10K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=99" />
+                      <PriceTableBtns goalDiscount="50%" couponCode="BF2026" oldAmount="$75" newAmount="$37.50" accountAmt="10K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=99" />
                     </TabPanel>
                     <TabPanel className="25K">
                       <OneStepPriceCard />
-                      <PriceTableBtns goalDiscount="30%" couponCode="FL20" oldAmount="$190"  newAmount="133$" accountAmt="25K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=100" />
+                      <PriceTableBtns goalDiscount="50%" couponCode="BF2026" oldAmount="$190" newAmount="$95" accountAmt="25K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=100" />
                     </TabPanel>
                     <TabPanel className="50K">
                       <OneStepPriceCard />
-                      <PriceTableBtns goalDiscount="30%" couponCode="FL20" oldAmount="$375"  newAmount="262.5$" accountAmt="50K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=101" />
+                      <PriceTableBtns goalDiscount="50%" couponCode="BF2026" oldAmount="$375" newAmount="$187.50" accountAmt="50K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=101" />
                     </TabPanel>
                     <TabPanel className="100K">
                       <OneStepPriceCard />
-                      <PriceTableBtns goalDiscount="30%" couponCode="FL20" oldAmount="$750"  newAmount="525$" accountAmt="100K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=102" />
+                      <PriceTableBtns goalDiscount="50%" couponCode="BF2026" oldAmount="$750" newAmount="$375" accountAmt="100K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=102" />
                     </TabPanel>
                     <TabPanel className="250K">
                       <OneStepPriceCard />
-                      <PriceTableBtns goalDiscount="30%" couponCode="FL20" oldAmount="$2000" newAmount="1400$"  accountAmt="250K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=103" />
+                      <PriceTableBtns goalDiscount="50%" couponCode="BF2026" oldAmount="$2,000" newAmount="$1,000" accountAmt="250K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=103" />
                     </TabPanel>
                     <TabPanel className="400K">
                       <OneStepPriceCard />
-                      <PriceTableBtns goalDiscount="30%" couponCode="FL20" oldAmount="$3,600" newAmount="2,520$"  accountAmt="400K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=104" />
+                      <PriceTableBtns goalDiscount="50%" couponCode="BF2026" oldAmount="$3,600" newAmount="$1,800" accountAmt="400K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=104" />
 
                     </TabPanel>
                   </Tabs>
@@ -158,25 +156,23 @@ function PriceTab() {
                     </TabList>
                     <TabPanel className="5K">
                       <InstantPriceCard />
-                      <PriceTableBtns offerDiscountBtn={true}
-                                limitedTime={true} goalDiscount="20%" couponCode="FL20" oldAmount="$200" newAmount="160$" accountAmt="5K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=180" />
+                      <PriceTableBtns goalDiscount="30%" couponCode="BF2026" oldAmount="$200" newAmount="$140" accountAmt="5K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=180" />
                     </TabPanel>
                     <TabPanel className="10K">
                       <InstantPriceCard />
-                      <PriceTableBtns offerDiscountBtn={true}
-                                limitedTime={true} goalDiscount="20%" couponCode="FL20"  oldAmount="$400" accountAmt="10K" newAmount="320$" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=181" />
+                      <PriceTableBtns goalDiscount="30%" couponCode="BF2026" oldAmount="$400" newAmount="$280" accountAmt="10K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=181" />
                     </TabPanel>
                     <TabPanel className="25K">
                       <InstantPriceCard />
-                      <PriceTableBtns goalDiscount="30%" couponCode="FL20"  oldAmount="$1,125" accountAmt="25K" newAmount="787.5$" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=182" />
+                      <PriceTableBtns goalDiscount="30%" couponCode="BF2026" oldAmount="$1,125" newAmount="$787.50" accountAmt="25K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=182" />
                     </TabPanel>
                     <TabPanel className="50K">
                       <InstantPriceCard />
-                      <PriceTableBtns goalDiscount="30%" couponCode="FL20"  oldAmount="$2,500" accountAmt="50K" newAmount="1750$" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=183" />
+                      <PriceTableBtns goalDiscount="30%" couponCode="BF2026" oldAmount="$2,500" newAmount="$1,750" accountAmt="50K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=183" />
                     </TabPanel>
                     <TabPanel className="100K">
                       <InstantPriceCard />
-                      <PriceTableBtns goalDiscount="30%" couponCode="FL20"  oldAmount="$5,000" accountAmt="100K"newAmount="3500$"  getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=184" />
+                      <PriceTableBtns goalDiscount="30%" couponCode="BF2026" oldAmount="$5,000" newAmount="$3,500" accountAmt="100K" getFundedLink="https://fundedlakedashboard.propaccount.com/en/challenges?planid=184" />
                     </TabPanel>
                     {/* <TabPanel className="250K">
                       <OneStepPriceCard />

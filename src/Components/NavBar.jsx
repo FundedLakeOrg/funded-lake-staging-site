@@ -2,7 +2,7 @@
 import { NavLink } from "react-router-dom";
 import { useState } from "react";
 import { Menu } from "lucide-react";
-import logo from "/assets/logo.webp";
+import logo from "/assets/fundedlake-wordmark.svg";
 import SecondaryButton from "./SecondaryButton";
 
 const Navbar = () => {
@@ -22,7 +22,7 @@ const Navbar = () => {
           to="/"
           className="text-xl font-bold flex items-center space-x-2 hover:scale-110 duration-300"
         >
-          <img className="md:w-[180px] w-[160px]" src={logo} alt="logo" />
+          <img className="md:w-[180px] w-[160px] h-auto" src={logo} alt="FundedLake" width="187" height="19" />
         </NavLink>
 
         {/* Desktop Menu */}

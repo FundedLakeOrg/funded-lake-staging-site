@@ -1,11 +1,16 @@
 import { X } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 
 function TopBar() {
   const [visible, setVisible] = useState(true);
 
   const [copied, setCopied] = useState(false);
+  useEffect(() => {
+    if (!copied) return;
+    const timer = window.setTimeout(() => setCopied(false), 2000);
+    return () => window.clearTimeout(timer);
+  }, [copied]);
   if (!visible) return null;
 
   return (
@@ -22,7 +27,7 @@ function TopBar() {
     </p>
 
     <button type="button" className="inline-flex min-h-9 shrink-0 items-center justify-center rounded-lg bg-white px-4 text-center font-bold leading-none text-[#102b69]" onClick={async () => {
-      try { await navigator.clipboard.writeText("WINTERGOLD26"); setCopied(true); } catch { setCopied(false); }
+      try { await navigator.clipboard.writeText("WINTERGOLD26"); setCopied(count => Number(count) + 1); } catch { setCopied(false); }
     }}>{copied ? "Copied!" : "Copy code: WINTERGOLD26"}</button>
   </div>
 

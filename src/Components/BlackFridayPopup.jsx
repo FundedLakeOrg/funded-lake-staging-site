@@ -4,6 +4,11 @@ import { X } from "lucide-react";
 export default function BlackFridayPopup() {
   const [open, setOpen] = useState(true);
   const [copied, setCopied] = useState(false);
+  useEffect(() => {
+    if (!copied) return;
+    const timer = window.setTimeout(() => setCopied(false), 2000);
+    return () => window.clearTimeout(timer);
+  }, [copied]);
 
   useEffect(() => {
     if (!open) return undefined;
@@ -19,7 +24,7 @@ export default function BlackFridayPopup() {
   const copyCode = async () => {
     try {
       await navigator.clipboard.writeText("WINTERGOLD26");
-      setCopied(true);
+      setCopied(count => Number(count) + 1);
     } catch {
       setCopied(false);
     }

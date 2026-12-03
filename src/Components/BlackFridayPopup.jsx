@@ -18,7 +18,7 @@ export default function BlackFridayPopup() {
 
   const copyCode = async () => {
     try {
-      await navigator.clipboard.writeText("BF2026");
+      await navigator.clipboard.writeText("WINTERGOLD26");
       setCopied(true);
     } catch {
       setCopied(false);
@@ -30,42 +30,41 @@ export default function BlackFridayPopup() {
       <section
         role="dialog"
         aria-modal="true"
-        aria-labelledby="black-friday-title"
+        aria-labelledby="december-offer-title"
         className="relative my-auto w-full max-w-[760px] overflow-hidden rounded-[28px] border border-[#16b8f1] bg-[#080f27] p-6 text-white shadow-[0_0_80px_#00bfff45] sm:p-10"
       >
         <div className="absolute inset-x-0 top-0 h-2 bg-[#0aa8df]" />
         <button
           type="button"
           onClick={() => setOpen(false)}
-          aria-label="Close Black Friday offer"
+          aria-label="Close December offer"
           className="absolute right-5 top-5 flex size-10 items-center justify-center rounded-full bg-[#16244b] text-white hover:bg-[#243866]"
         >
           <X size={22} />
         </button>
         <p className="pr-12 text-sm font-bold tracking-wide text-[#19c4f1]">FUNDEDLAKE / LIMITED TIME</p>
-        <h2 id="black-friday-title" className="mt-5 text-4xl font-extrabold leading-tight sm:text-6xl">BLACK FRIDAY</h2>
-        <p className="mt-2 text-base text-[#c9d8eb] sm:text-lg">Your next challenge starts here.</p>
+        <h2 id="december-offer-title" className="mt-5 text-4xl font-extrabold leading-tight sm:text-6xl">December offer: Save up to 40%</h2>
         <div className="mt-7 grid text-center gap-3 sm:grid-cols-2">
           <div className="rounded-2xl border border-[#294b76] bg-[#111d43] p-5">
-            <strong className="block text-3xl text-[#23c5ef]">50% OFF</strong>
-            <span className="mt-2 block font-semibold">Challenge plans</span>
+            <strong className="block text-3xl text-[#23c5ef]">40% OFF</strong>
+            <span className="mt-2 block font-semibold">All Challenge plans</span>
           </div>
           <div className="rounded-2xl border border-[#294b76] bg-[#111d43] p-5">
-            <strong className="block text-3xl text-[#23c5ef]">30% OFF</strong>
-            <span className="mt-2 block font-semibold">Instant Funding only</span>
+            <strong className="block text-3xl text-[#23c5ef]">25% OFF</strong>
+            <span className="mt-2 block font-semibold">All Instant Funding plans</span>
           </div>
         </div>
         <p className="mt-4 rounded-xl border border-[#16a9ce] bg-[#092f47] p-4 text-center font-semibold text-[#dbf9ff]">
-          ✦ FREE Rapid daily payout add-on with both offers
+          Both offers include the Rapid Daily Payouts add-on at no extra cost.
         </p>
-        <p className="mt-6 text-sm font-bold text-[#98b2cf]">USE CODE</p>
+        <p className="mt-6 text-sm font-bold text-[#98b2cf]">USE CODE AT CHECKOUT</p>
         <div className="mt-3 flex flex-col gap-3 sm:flex-row">
-          <span className="flex min-h-14 flex-1 items-center justify-center rounded-xl border border-[#39789f] bg-[#101a36] px-5 text-2xl font-extrabold tracking-wide">BF2026</span>
+          <span className="flex min-h-14 flex-1 items-center justify-center rounded-xl border border-[#39789f] bg-[#101a36] px-5 text-2xl font-extrabold tracking-wide">WINTERGOLD26</span>
           <button type="button" onClick={copyCode} className="flex min-h-14 flex-1 items-center justify-center text-center leading-none rounded-xl bg-[#09b9eb] px-5 text-lg font-bold text-[#061229] hover:bg-[#54d5f5]">
-            {copied ? "COPIED!" : "COPY CODE"}
+            {copied ? "COPIED!" : "Copy code: WINTERGOLD26"}
           </button>
         </div>
-        <p className="mt-3 text-sm text-[#b4c7da]">Valid November 26–30</p>
+        <p className="mt-3 text-sm text-[#b4c7da]">Valid December 1–31, 2026</p>
       </section>
     </div>
   );

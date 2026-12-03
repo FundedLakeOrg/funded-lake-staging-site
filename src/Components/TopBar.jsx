@@ -18,12 +18,12 @@ function TopBar() {
 
   <div className="flex flex-col sm:flex-row items-center gap-2 justify-center px-8 md:px-24">
     <p className="text-[14px] md:text-xl lg:text-xl font-medium">
-      Use code <strong>BF2026</strong> for 50% OFF Challenge plans / 30% OFF Instant Funding only + free Rapid daily payout add-on. Valid Nov 26–30.
+      40% off Challenge plans · 25% off Instant Funding · Free Rapid Daily Payouts add-on with both · Ends Dec 31
     </p>
 
     <button type="button" className="inline-flex min-h-9 shrink-0 items-center justify-center rounded-lg bg-white px-4 text-center font-bold leading-none text-[#102b69]" onClick={async () => {
-      try { await navigator.clipboard.writeText("BF2026"); setCopied(true); } catch { setCopied(false); }
-    }}>{copied ? "Copied!" : "Copy BF2026"}</button>
+      try { await navigator.clipboard.writeText("WINTERGOLD26"); setCopied(true); } catch { setCopied(false); }
+    }}>{copied ? "Copied!" : "Copy code: WINTERGOLD26"}</button>
   </div>
 
   {/* <div className="flex flex-col sm:flex-row items-center gap-2 justify-center px-8 md:px-24">

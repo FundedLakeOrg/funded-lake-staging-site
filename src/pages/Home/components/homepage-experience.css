@@ -1,0 +1,77 @@
+.flx-home{--flx-cyan:#00c4f4;--flx-line:#24465e;color:#fff;background:#06080e;font-family:var(--font-primary)}
+.flx-container{max-width:1152px;width:calc(100% - 48px);margin-inline:auto}
+.flx-home button,.flx-home a{ -webkit-tap-highlight-color:transparent}
+.flx-home button{cursor:pointer}
+.flx-home button:focus-visible,.flx-home a:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.flx-home .flx-button{display:inline-flex;align-items:center;justify-content:center;gap:16px;background:var(--flx-cyan);color:#03101c;font-weight:800;font-size:16px;text-decoration:none;min-height:56px;padding:16px 28px;border-radius:9px;border:1px solid #15d5f8;box-shadow:inset 0 1px 0 #ffffff36;transition:filter .18s,transform .18s;text-align:center}
+.flx-home .flx-button:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.flx-hero{position:relative;isolation:isolate;padding:136px 0 72px;overflow:hidden;min-height:650px}
+.flx-hero-art{position:absolute;inset:40px -5% 0 35%;z-index:-1;pointer-events:none;mask-image:linear-gradient(to right,transparent,#000 18%,#000 90%,transparent);-webkit-mask-image:linear-gradient(to right,transparent,#000 18%,#000 90%,transparent)}
+.flx-hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,#06080e00 65%,#06080e),linear-gradient(to right,#06080e 0%,#06080e00 30%)}
+.flx-hero-art img{width:100%;height:100%;object-fit:cover;object-position:center}
+.flx-home h1{font-size:clamp(42px,4.7vw,66px);line-height:1.05;letter-spacing:-.035em;font-weight:850;text-transform:uppercase;margin:0;max-width:680px}
+.flx-home h1 span{display:block}.flx-home h1 span:nth-child(2){color:var(--flx-cyan)}
+.flx-hero-description{font-size:19px;line-height:1.6;max-width:580px;margin:25px 0;color:#e1e7ef;text-wrap:pretty}
+.flx-hero-chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:24px 0 30px;padding:0}
+.flx-hero-chips li{display:flex;align-items:center;gap:7px;border:1px solid #20435b;background:linear-gradient(135deg,#102438d9,#06101cd9);border-radius:8px;padding:10px;font-size:11px;font-weight:600}
+.flx-hero-chips svg{color:var(--flx-cyan);flex-shrink:0}
+.flx-hero-offer{font-size:13px;border-left:2px solid var(--flx-cyan);padding-left:14px;margin-top:24px;color:#dbe6ef}
+.flx-hero-offer strong{color:var(--flx-cyan)}
+.flx-section-title{text-align:center;margin-bottom:36px}
+.flx-home .flx-section-title h2{color:#fff;font-size:clamp(26px,3.1vw,44px);font-weight:800;line-height:1.2;letter-spacing:-.025em;margin:0;text-transform:uppercase}
+.flx-section-title>span{display:block;width:78px;height:4px;background:var(--flx-cyan);margin:22px auto 0}
+.flx-how{padding-top:32px;padding-bottom:76px}
+.flx-step-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.flx-small-card{border:1px solid var(--flx-line);border-radius:14px;padding:26px;background:linear-gradient(125deg,#0c2032 0%,#08131f 70%,#091723 100%);box-shadow:inset 0 1px 0 #ffffff05}
+.flx-step-heading{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+.flx-home h3{font-size:20px;font-weight:750;line-height:1.25;color:#fff;margin:0}
+.flx-step-number{background:var(--flx-cyan);color:#03101c;display:flex;align-items:center;justify-content:center;flex-shrink:0;width:48px;height:48px;font-size:23px;font-weight:800;border-radius:9px;box-shadow:inset 0 1px 3px #ffffff55}
+.flx-small-card p{font-size:14px;line-height:1.65;color:#e0e7ee;margin:0}
+.flx-pricing{scroll-margin-top:28px;padding-top:8px;padding-bottom:30px}
+.flx-pricing-card{padding:30px 34px 32px;background:radial-gradient(ellipse at 50% 0%,#0a2235 0%,#06101d 65%);border:1px solid var(--flx-line);border-radius:16px}
+.flx-choices{display:flex;justify-content:center;margin:0 auto 22px;gap:5px;max-width:100%;flex-wrap:wrap}
+.flx-choices button{border:1px solid #375a73;color:white;background:linear-gradient(125deg,#132b42,#07121e);padding:13px 20px;border-radius:9px;font-size:14px;line-height:1.3;font-weight:750;text-align:center;min-height:46px;flex:1;transition:background .15s,color .15s}
+.flx-choices button[aria-pressed=true]{background:var(--flx-cyan);border-color:#0bd9f4;color:#03101c;box-shadow:inset 0 1px 2px #ffffff44}
+.flx-choices button:hover{border-color:var(--flx-cyan)}
+.flx-market{width:600px}.flx-program{width:820px}.flx-tier{width:600px}.flx-sizes{gap:10px;margin-top:26px;margin-bottom:28px}
+.flx-sizes button{padding:13px 8px}
+.flx-table-wrap{border:1px solid #26485e;border-radius:11px;overflow:hidden}
+.flx-rules{border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;color:#fff;text-align:center}
+.flx-rules th,.flx-rules td{border-bottom:1px solid #1f3b50;border-right:1px solid #1f3b50;padding:15px 12px;vertical-align:middle}
+.flx-rules thead th{background:linear-gradient(110deg,#19364b,#102638);font-size:16px;font-weight:750}
+.flx-rules thead th:first-child,.flx-rules tbody th{width:25%}
+.flx-rules tbody th{text-align:left;font-weight:650;padding-left:22px}
+.flx-rules tbody tr:nth-child(even){background:#0c1f2f66}
+.flx-rules th:last-child,.flx-rules td:last-child{border-right:0}
+.flx-rules tbody tr:last-child>*{border-bottom:0}
+.flx-rule-value{display:flex;gap:6px;align-items:center;justify-content:center}
+.flx-info{color:#88a7bc;display:inline-flex;align-items:center;background:none;border:0;padding:3px;flex-shrink:0}
+.flx-info:hover{color:var(--flx-cyan)}
+.flx-rule-detail{font-size:11px;line-height:1.5;color:#dbe7f0;text-align:left;margin:9px 0 0}
+.flx-checkout{text-align:center;padding-top:24px;display:flex;flex-direction:column;align-items:center}
+.flx-price{display:flex;justify-content:center;align-items:center;gap:18px;margin:0}
+.flx-price del{font-weight:750;font-size:34px;color:#8c9ba8;text-decoration-thickness:3px}
+.flx-price strong{font-size:60px;line-height:1.1;letter-spacing:-.045em;font-weight:850;color:var(--flx-cyan)}
+.flx-plan-description{font-size:16px;color:#f0f4f8;margin:12px 0}
+.flx-coupon{border:1px solid var(--flx-cyan);border-radius:9px;background:#061420;color:#e8f0f6;font-size:13px;padding:8px 14px;min-width:240px;min-height:36px;font-weight:600}
+.flx-coupon strong{color:var(--flx-cyan)}
+.flx-buy{min-width:400px;margin-top:24px}
+.flx-stats{padding-top:0;padding-bottom:46px}
+.flx-stats-card{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:26px 0;background:linear-gradient(110deg,#0c2235,#07111f);border:1px solid var(--flx-line);border-radius:14px}
+.flx-stats-card>div{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;text-align:center;border-right:1px solid #3c596e}
+.flx-stats-card>div:last-child{border-right:0}
+.flx-stats strong{color:var(--flx-cyan);font-size:44px;line-height:1.1;letter-spacing:-.025em;font-weight:850}
+.flx-stats span{font-size:17px;color:#f1f6fa}
+.flx-why{padding-bottom:80px;scroll-margin-top:24px}
+.flx-benefit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.flx-benefit{text-align:center;padding:26px 18px}
+.flx-benefit>svg{color:var(--flx-cyan);margin:0 auto 18px}
+.flx-benefit h3{font-size:18px;max-width:170px;margin:0 auto 14px}
+.flx-benefit p{font-size:13px}
+.flx-sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.flx-futures{color:#fff}.flx-futures .react-tabs__tab-list{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:20px}
+.flx-futures .react-tabs__tab{list-style:none;border:1px solid #375a73;border-radius:9px!important;background:#0c2235;padding:12px 20px;margin:0;cursor:pointer}
+.flx-futures .react-tabs__tab--selected{background:var(--flx-cyan)!important;color:#03101c!important}
+@media(max-width:1000px){.flx-hero{padding-top:120px}.flx-hero-art{left:30%;opacity:.8}.flx-hero-description{max-width:500px}.flx-step-grid{gap:14px}.flx-small-card{padding:20px}.flx-step-heading{gap:12px}.flx-home h3{font-size:18px}.flx-benefit-grid{gap:12px}}
+@media(max-width:767px){.flx-container{width:calc(100% - 32px)}.flx-hero{padding-top:108px;padding-bottom:230px;min-height:auto}.flx-hero-art{inset:auto -10% -5px 10%;height:300px;opacity:.85;mask-image:linear-gradient(to bottom,transparent,#000 20%,#000);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 20%,#000)}.flx-hero-art:after{background:linear-gradient(to bottom,#06080e00 60%,#06080e)}.flx-home h1{font-size:clamp(39px,8vw,60px)}.flx-hero-description{font-size:16px;max-width:560px}.flx-hero-chips{gap:6px;margin:20px 0 24px}.flx-hero-chips li{font-size:10px;padding:8px}.flx-hero-button{width:100%}.flx-hero-offer{margin-top:20px;font-size:12px}.flx-how{padding-top:26px;padding-bottom:46px}.flx-section-title{margin-bottom:26px}.flx-section-title>span{margin-top:16px;width:58px;height:3px}.flx-step-grid{grid-template-columns:1fr}.flx-step-heading{margin-bottom:12px}.flx-step-number{height:42px;width:42px;font-size:20px}.flx-home h3{font-size:18px}.flx-small-card p{font-size:13px}.flx-pricing-card{padding:18px 12px 22px}.flx-choices{margin-bottom:14px;gap:4px}.flx-choices button{font-size:12px;padding:12px 8px;min-height:42px}.flx-sizes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-top:20px;margin-bottom:20px}.flx-sizes button{padding:11px 4px;min-height:40px}.flx-rules{font-size:11px}.flx-rules th,.flx-rules td{padding:12px 5px;overflow-wrap:anywhere}.flx-rules tbody th{padding-left:8px}.flx-rules thead th{font-size:12px}.flx-rules thead th:first-child,.flx-rules tbody th{width:31%}.flx-rule-value{gap:2px;flex-wrap:wrap}.flx-info{padding:2px}.flx-info svg{width:11px;height:11px}.flx-rule-detail{font-size:10px}.flx-checkout{padding-top:20px}.flx-price strong{font-size:48px}.flx-price del{font-size:27px}.flx-plan-description{font-size:13px;line-height:1.6}.flx-home .flx-buy{width:100%;min-width:0;font-size:14px;margin-top:20px}.flx-stats{padding-bottom:34px}.flx-stats-card{padding:22px 5px}.flx-stats strong{font-size:clamp(23px,6vw,36px)}.flx-stats span{font-size:10px}.flx-stats-card>div{gap:8px}.flx-benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.flx-benefit{padding:22px 12px}.flx-benefit h3{font-size:16px}.flx-benefit p{font-size:12px}.flx-why{padding-bottom:48px}}
+@media(prefers-reduced-motion:reduce){.flx-home .flx-button,.flx-choices button{transition:none}.flx-home .flx-button:hover{transform:none}}

@@ -15,6 +15,7 @@ function Home() {
     <div className='overflow-hidden'>
       <Seo title="FUNDEDLAKE | Trading Challenges and Instant Funding" description="Explore FundedLake trading challenges, two step and one step evaluations, instant funding options, account sizes and trading rules." path="/" />
       <HomepageExperience />
+      <div className="flx-lower">
       <MapSection />
       <ComparisonTable />
       <TradingSection />
@@ -22,6 +23,7 @@ function Home() {
       <CertificateMarqueeSlider />
       <TraderWorld />
       <TrustPilotMarquee />
+      </div>
       
     </div>
   )

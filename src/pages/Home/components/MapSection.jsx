@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
-import globeImg from "/assets/globe-bg.png";
+import globeImg from "/assets/globe-blue.svg";
 import topSep from "/assets/top-saprator.jpg";
 import botSep from "/assets/bot-saprator.jpg";
 import PrimaryButton from "../../../Components/PrimaryButton";

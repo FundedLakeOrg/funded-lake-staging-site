@@ -75,3 +75,37 @@
 @media(max-width:1000px){.flx-hero{padding-top:120px}.flx-hero-art{left:30%;opacity:.8}.flx-hero-description{max-width:500px}.flx-step-grid{gap:14px}.flx-small-card{padding:20px}.flx-step-heading{gap:12px}.flx-home h3{font-size:18px}.flx-benefit-grid{gap:12px}}
 @media(max-width:767px){.flx-container{width:calc(100% - 32px)}.flx-hero{padding-top:108px;padding-bottom:230px;min-height:auto}.flx-hero-art{inset:auto -10% -5px 10%;height:300px;opacity:.85;mask-image:linear-gradient(to bottom,transparent,#000 20%,#000);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 20%,#000)}.flx-hero-art:after{background:linear-gradient(to bottom,#06080e00 60%,#06080e)}.flx-home h1{font-size:clamp(39px,8vw,60px)}.flx-hero-description{font-size:16px;max-width:560px}.flx-hero-chips{gap:6px;margin:20px 0 24px}.flx-hero-chips li{font-size:10px;padding:8px}.flx-hero-button{width:100%}.flx-hero-offer{margin-top:20px;font-size:12px}.flx-how{padding-top:26px;padding-bottom:46px}.flx-section-title{margin-bottom:26px}.flx-section-title>span{margin-top:16px;width:58px;height:3px}.flx-step-grid{grid-template-columns:1fr}.flx-step-heading{margin-bottom:12px}.flx-step-number{height:42px;width:42px;font-size:20px}.flx-home h3{font-size:18px}.flx-small-card p{font-size:13px}.flx-pricing-card{padding:18px 12px 22px}.flx-choices{margin-bottom:14px;gap:4px}.flx-choices button{font-size:12px;padding:12px 8px;min-height:42px}.flx-sizes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-top:20px;margin-bottom:20px}.flx-sizes button{padding:11px 4px;min-height:40px}.flx-rules{font-size:11px}.flx-rules th,.flx-rules td{padding:12px 5px;overflow-wrap:anywhere}.flx-rules tbody th{padding-left:8px}.flx-rules thead th{font-size:12px}.flx-rules thead th:first-child,.flx-rules tbody th{width:31%}.flx-rule-value{gap:2px;flex-wrap:wrap}.flx-info{padding:2px}.flx-info svg{width:11px;height:11px}.flx-rule-detail{font-size:10px}.flx-checkout{padding-top:20px}.flx-price strong{font-size:48px}.flx-price del{font-size:27px}.flx-plan-description{font-size:13px;line-height:1.6}.flx-home .flx-buy{width:100%;min-width:0;font-size:14px;margin-top:20px}.flx-stats{padding-bottom:34px}.flx-stats-card{padding:22px 5px}.flx-stats strong{font-size:clamp(23px,6vw,36px)}.flx-stats span{font-size:10px}.flx-stats-card>div{gap:8px}.flx-benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.flx-benefit{padding:22px 12px}.flx-benefit h3{font-size:16px}.flx-benefit p{font-size:12px}.flx-why{padding-bottom:48px}}
 @media(prefers-reduced-motion:reduce){.flx-home .flx-button,.flx-choices button{transition:none}.flx-home .flx-button:hover{transform:none}}
+
+/* Match the lower homepage and footer to the mockup palette. */
+.flx-lower{background:#06080e;color:#fff;--flx-cyan:#00c4f4;--flx-line:#24465e}
+.flx-lower h2{color:#fff;font-size:clamp(26px,3.1vw,44px);line-height:1.2;font-weight:800;letter-spacing:-.025em}
+.flx-lower h2::after{content:"";display:block;width:78px;height:4px;background:#00c4f4;margin:22px auto 0}
+.flx-lower h3,.flx-lower h5,.flx-lower h6{color:#fff}
+.flx-lower p{color:#e0e7ee}
+.flx-lower img[src*="saprator.jpg"],.flx-lower img.absolute[alt=""]{display:none}
+.flx-lower .trade-world-section{background:#06080e}
+.flx-lower .trade-col,.flx-lower .success-story,.flx-lower .traders-world-col,
+.flx-lower .card,.flx-lower div.bg-eff-col{background:linear-gradient(125deg,#0c2032 0%,#08131f 70%,#091723 100%);border:1px solid #24465e;border-radius:14px;box-shadow:inset 0 1px 0 #ffffff05}
+.flx-lower .trade-col{inset:0;width:100%;height:100%;outline:0;backdrop-filter:none}
+.flx-lower .card .blob{display:none}
+.flx-lower .bg-eff-col::before,.flx-lower .bg-eff-col::after{display:none}
+.flx-lower div.bg-eff-col>div{background:transparent}
+.flx-lower .dot_1,.flx-lower .dot_2,.flx-lower .dot_3,.flx-lower .dot_4{background:#00c4f4;opacity:.35}
+.flx-lower div:has(>table){background:#06101d;border-color:#24465e;box-shadow:none}
+.flx-lower table thead tr{background:linear-gradient(110deg,#19364b,#102638)}
+.flx-lower table tbody tr{background:#06101d}
+.flx-lower table tbody tr:nth-child(even){background:#0c1f2f}
+.flx-lower table th,.flx-lower table td,.flx-lower table tr{border-color:#24465e}
+.flx-lower table tbody td:last-child{color:#00c4f4}
+.flx-lower .ico_creative_btn{background:#00c4f4;border:1px solid #15d5f8;border-radius:9px;color:#03101c;box-shadow:inset 0 1px 0 #ffffff36;min-height:56px}
+.flx-lower .ico_creative_btn .btn-shadow,.flx-lower .ico_creative_btn .btn-side-dot{display:none}
+.flx-lower .ico_creative_btn svg{fill:#03101c}
+.flx-lower .ico_creative_btn:hover{filter:brightness(1.12)}
+.flx-lower .swiper-button-next,.flx-lower .swiper-button-prev{color:#00c4f4;background:#102638;border-color:#24465e}
+body:has(.flx-home) .flx-footer{background:#06080e;border-top:1px solid #24465e}
+body:has(.flx-home) .flx-footer p,body:has(.flx-home) .flx-footer li{color:#cbd7e1}
+body:has(.flx-home) .flx-footer a:hover{color:#00c4f4}
+body:has(.flx-home) .flx-footer .group{background:linear-gradient(125deg,#0c2032,#08131f);border-color:#24465e;box-shadow:none}
+body:has(.flx-home) .flx-footer .group:hover{border-color:#00c4f4;box-shadow:0 0 12px #00c4f426}
+body:has(.flx-home) .flx-footer .group svg{color:#00c4f4}
+@media(max-width:767px){.flx-lower h2::after{width:58px;height:3px;margin-top:16px}}

@@ -19,11 +19,11 @@ function Home() {
     <div className='overflow-hidden'>
       <Seo title="FUNDEDLAKE | Trading Challenges and Instant Funding" description="Explore FundedLake trading challenges, two step and one step evaluations, instant funding options, account sizes and trading rules." path="/" />
       <HeroSection />
-      <ChooseUs />
       <HowWorks />
-      <PriceTab />
-      <MapSection />
+      <div id="choose-your-challenge" style={{scrollMarginTop: 24}}><PriceTab /></div>
       <StatsSection />
+      <ChooseUs />
+      <MapSection />
       <ComparisonTable />
       <TradingSection />
       <SuccessStory />

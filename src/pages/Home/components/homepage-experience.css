@@ -109,3 +109,7 @@ body:has(.flx-home) .flx-footer .group{background:linear-gradient(125deg,#0c2032
 body:has(.flx-home) .flx-footer .group:hover{border-color:#00c4f4;box-shadow:0 0 12px #00c4f426}
 body:has(.flx-home) .flx-footer .group svg{color:#00c4f4}
 @media(max-width:767px){.flx-lower h2::after{width:58px;height:3px;margin-top:16px}}
+
+.flx-lower img[src*="bicon-icons-bg"],.flx-lower img[src*="shape_wallet"]{display:none}
+body:has(.flx-home) .flx-footer li img{display:none}
+body:has(.flx-home) .flx-footer li a::before{content:"›";color:#00c4f4;font-weight:800;margin-right:8px}

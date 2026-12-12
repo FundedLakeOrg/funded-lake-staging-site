@@ -1,8 +1,4 @@
-import tradeIcon1 from "/assets/trade-icon1.png";
-import tradeIcon2 from "/assets/trade-icon2.png";
-import tradeIcon3 from "/assets/trade-icon3.png";
-import tradeIcon4 from "/assets/trade-icon4.png";
-import tradeIcon5 from "/assets/trade-icon5.png";
+import { ArrowLeftRight, Gem, Bitcoin, ChartNoAxesCombined, Factory } from "lucide-react";
 import walletIcon from "/assets/shape_wallet.png";
 import coineCubeIcon from "/assets/bicon-icons-bg-right.png";
 import { motion } from "framer-motion";
@@ -58,7 +54,7 @@ function TradingSection() {
             <div className="bg trade-col" />
             <div className="blob" />
             <div className="relative z-10 flex flex-col items-center justify-center">
-              <img src={tradeIcon1} alt="" />
+              <span className="flx-market-icon"><ArrowLeftRight size={42} strokeWidth={1.6} aria-hidden="true" /></span>
               <h3 className="text-white text-2xl font-bold mt-6">Forex</h3>
             </div>
           </motion.div>
@@ -76,7 +72,7 @@ function TradingSection() {
             <div className="bg trade-col" />
             <div className="blob" />
             <div className="relative z-10 flex flex-col items-center justify-center">
-              <img src={tradeIcon2} alt="" />
+              <span className="flx-market-icon"><Gem size={42} strokeWidth={1.6} aria-hidden="true" /></span>
               <h3 className="text-white text-2xl font-bold mt-6">Metal</h3>
             </div>
           </motion.div>
@@ -93,7 +89,7 @@ function TradingSection() {
             <div className="bg trade-col" />
             <div className="blob" />
             <div className="relative z-10 flex flex-col items-center justify-center">
-              <img src={tradeIcon3} alt="" />
+              <span className="flx-market-icon"><Bitcoin size={42} strokeWidth={1.6} aria-hidden="true" /></span>
               <h3 className="text-white text-2xl font-bold mt-6">Crypto</h3>
             </div>
           </motion.div>
@@ -114,7 +110,7 @@ function TradingSection() {
             <div className="bg trade-col" />
             <div className="blob" />
             <div className="relative z-10 flex flex-col items-center justify-center">
-              <img src={tradeIcon4} alt="" />
+              <span className="flx-market-icon"><ChartNoAxesCombined size={42} strokeWidth={1.6} aria-hidden="true" /></span>
               <h3 className="text-white text-2xl font-bold mt-6">Indices</h3>
             </div>
           </motion.div>
@@ -131,7 +127,7 @@ function TradingSection() {
             <div className="bg trade-col" />
             <div className="blob" />
             <div className="relative z-10 flex flex-col items-center justify-center">
-              <img src={tradeIcon5} alt="" />
+              <span className="flx-market-icon"><Factory size={42} strokeWidth={1.6} aria-hidden="true" /></span>
               <h3 className="text-white text-2xl font-bold mt-6">
                 Commodities
               </h3>

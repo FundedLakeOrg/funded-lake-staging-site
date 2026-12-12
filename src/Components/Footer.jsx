@@ -17,7 +17,7 @@ const socialLinks = [
 
 function Footer() {
   return (
-    <div className="w-full max-w-6xl mx-auto px-4 py-6 md:py-3 lg:px-0 lg:py-16 text-white">
+    <div className="flx-footer w-full max-w-6xl mx-auto px-4 py-6 md:py-3 lg:px-0 lg:py-16 text-white">
       <div className="grid md:grid-cols-4 md:gap-10 gap-4">
         <div>
           <div>

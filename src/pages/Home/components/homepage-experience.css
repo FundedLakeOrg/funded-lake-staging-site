@@ -117,3 +117,14 @@ body:has(.flx-home) .flx-footer li a::before{content:"›";color:#00c4f4;font-we
 .flx-lower .flx-market-icon{display:flex;align-items:center;justify-content:center;width:76px;height:76px;color:#00c4f4;background:#0a2639;border:1px solid #24465e;border-radius:16px}
 .flx-lower .flx-market-icon svg{width:42px;height:42px;filter:drop-shadow(0 0 7px #00c4f426)}
 .flx-lower .card .trade-col{border:0;outline:0}
+
+/* Consistent Futures palette across Standard and Plus account cards. */
+.flx-home .flx-futures .evalution-phase,.flx-home .flx-futures .funded{background:linear-gradient(125deg,#0c2032 0%,#08131f 70%,#091723 100%);border:1px solid #24465e;border-radius:14px}
+.flx-home .flx-futures hr{background:#24465e;border-color:#24465e}
+.flx-home .flx-futures h3 span{color:#00c4f4}
+.flx-home .flx-futures [role="tablist"]{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:22px auto}
+.flx-home .flx-futures [role="tab"]{list-style:none;border:1px solid #375a73;border-radius:9px!important;background:linear-gradient(125deg,#132b42,#07121e);padding:13px 20px;margin:0;font-size:14px;font-weight:750;color:#fff;cursor:pointer}
+.flx-home .flx-futures [role="tab"][aria-selected="true"]{background:#00c4f4!important;border-color:#0bd9f4;color:#03101c!important}
+.flx-home .flx-futures .ico_creative_btn{background:#00c4f4;border:1px solid #15d5f8;border-radius:9px;color:#03101c;min-height:56px}
+.flx-home .flx-futures .ico_creative_btn .btn-shadow,.flx-home .flx-futures .ico_creative_btn .btn-side-dot{display:none}
+.flx-home .flx-futures .ico_creative_btn svg{fill:#03101c}

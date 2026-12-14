@@ -1,0 +1,48 @@
+/* Shared FundedLake palette for every public page and shared controls. */
+:root{--flx-bg:#06080e;--flx-panel:#08131f;--flx-line:#24465e;--flx-cyan:#00c4f4;--color-secondary:#76c6d8;--accent-color:#08131f}
+html,body{background-color:var(--flx-bg)}
+.flx-inner-pages{background:var(--flx-bg);color:#fff}
+.flx-inner-pages :is(.navy-bg-gradient,.navy-left-side-gradient,.navy-right-side-gradient){background:radial-gradient(ellipse,#103b5073,transparent 72%)}
+.flx-inner-pages .hero-gradient-ball{background:radial-gradient(circle,#103b5055,transparent 70%)}
+.flx-inner-pages img:is([src*="saprator.jpg"],[src*="bicon-icons-bg"],[src*="shape_wallet"],[src*="shape_locker"]){display:none}
+.flx-inner-pages :is(.mission-col,.faq-bg-col,.form-col,.founders-col,.radial-bg,.forex-vdo){background:linear-gradient(125deg,#0c2032 0%,#08131f 70%,#091723 100%);border:1px solid var(--flx-line);box-shadow:inset 0 1px 0 #ffffff05}
+.flx-inner-pages [class*="bg-[#0f1021]"]{background:linear-gradient(125deg,#0c2032,#08131f);border:1px solid var(--flx-line)}
+.flx-inner-pages [class*="bg-[#000b1f]"]{background:#06101d;border:1px solid var(--flx-line)}
+.flx-inner-pages .bg-eff-col{background:linear-gradient(125deg,#0c2032,#08131f);border-color:var(--flx-line)}
+.flx-inner-pages .bg-eff-col:hover{background:linear-gradient(125deg,#103b50,#0a293b);border-color:var(--flx-cyan)}
+.flx-inner-pages .bg-eff-col>div{background:var(--flx-panel)}
+.flx-inner-pages .bg-eff-col::before,.flx-inner-pages .bg-eff-col::after{background:var(--flx-bg)}
+.flx-inner-pages :is(.dot_1,.dot_2,.dot_3,.dot_4){background:var(--flx-cyan);opacity:.35}
+.flx-inner-pages .founders-gradient-border{background:linear-gradient(135deg,#00c4f4,#103b50,#76c6d8)}
+.flx-inner-pages :is(.text-blue-400,.text-orange-500){color:var(--flx-cyan)}
+.flx-inner-pages :is(p,.text-gray-300){color:#dbe7ef}
+.flx-inner-pages .text-gray-400{color:#9eb5c6}
+.flx-inner-pages .faq-tabs [role="tablist"]{border:1px solid var(--flx-line)!important;background:#08131f}
+.flx-inner-pages .faq-tabs [role="tab"]{background:transparent;border:1px solid transparent;color:#fff;border-radius:9px!important;cursor:pointer}
+.flx-inner-pages .faq-tabs [role="tab"]:hover{background:#103b50;border-color:#28748a}
+.flx-inner-pages .faq-tabs [role="tab"][aria-selected="true"]{background:var(--flx-cyan)!important;color:#03101c!important;border-color:#15d5f8}
+.flx-inner-pages :is(input:not([type="checkbox"]):not([type="radio"]),textarea,select){background:#06101d;color:#fff;border:1px solid #375a73;box-shadow:none;color-scheme:dark}
+.flx-inner-pages :is(input,textarea)::placeholder{color:#9eb5c6;font-weight:500}
+.flx-inner-pages :is(input,textarea,select):focus{outline:2px solid var(--flx-cyan);outline-offset:2px;border-color:var(--flx-cyan)}
+.flx-inner-pages :is(button,a,[role="tab"]):focus-visible{outline:2px solid var(--flx-cyan);outline-offset:3px}
+.flx-inner-pages button[type="submit"]{background:var(--flx-cyan);color:#03101c;border:1px solid #15d5f8}
+.flx-inner-pages button[type="submit"]:hover{background:#76def6}
+.ico_creative_btn{background:#00c4f4;border:1px solid #15d5f8;border-radius:9px;color:#03101c;box-shadow:inset 0 1px 0 #ffffff36}
+.ico_creative_btn :is(.btn-shadow,.btn-side-dot){display:none}
+.ico_creative_btn svg{fill:#03101c}
+.ico_creative_btn:hover{filter:brightness(1.12)}
+nav .Btn{background:linear-gradient(125deg,#103b50,#0a293b);border-color:#28748a;color:#fff}
+nav .Btn::before{display:none}
+nav .Btn:hover{background:#164b60;border-color:#00c4f4}
+.flx-footer{background:#06080e;border-top:1px solid #24465e}
+.flx-footer p,.flx-footer li{color:#cbd7e1}
+.flx-footer a:hover{color:#00c4f4}
+.flx-footer .group{background:linear-gradient(125deg,#0c2032,#08131f);border-color:#24465e;box-shadow:none}
+.flx-footer .group:hover{border-color:#00c4f4;box-shadow:0 0 12px #00c4f426}
+.flx-footer .group svg{color:#00c4f4}
+.flx-footer li img{display:none}
+.flx-footer li a::before{content:"›";color:#00c4f4;font-weight:800;margin-right:8px}
+::-webkit-scrollbar-track{background:#06080e}
+::-webkit-scrollbar-thumb{background:#24465e}
+::-webkit-scrollbar-thumb:hover{background:#28748a}
+*{scrollbar-color:#24465e #06080e}

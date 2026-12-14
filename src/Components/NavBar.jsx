@@ -8,8 +8,12 @@ import SecondaryButton from "./SecondaryButton";
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
+  const closeMenuOnNavigation = (event) => {
+    if (event.target.closest("a")) setIsOpen(false);
+  };
+
   return (
-    <nav className=" text-white bg-transparent absolute left-0 right-0 z-[999]">
+    <nav onClick={closeMenuOnNavigation} className=" text-white bg-transparent absolute left-0 right-0 z-[999]">
       <div
         className={`w-full sticky top-0 left-0 max-w-6xl mx-auto px-4 py-3 md:py-3 lg:px-0 lg:py-6  flex items-center justify-between ${
           isOpen
@@ -69,7 +73,9 @@ const Navbar = () => {
 
         {/* Mobile Menu Button */}
         <button
-          onClick={() => setIsOpen(!isOpen)}
+          onClick={() => setIsOpen((open) => !open)}
+          aria-expanded={isOpen}
+          aria-controls="mobile-navigation"
           className="lg:hidden focus:outline-none flex border cursor-pointer py-[5px] px-2 rounded-[6px] gap-2 md:text-[16px] text-[14px] items-center"
         >
           <Menu className="w-6 h-6" /> MENU
@@ -79,6 +85,7 @@ const Navbar = () => {
       {/* Mobile Dropdown Menu */}
       {isOpen && (
         <div
+          id="mobile-navigation"
           className={`lg:hidden mt-0 space-y-2 text-center flex flex-col px-4 pb-6 pt-4 items-start md:gap-4 gap-5 ${
             isOpen ? "bg-[var(--accent-color)]" : "bg-transparent"
           }`}
@@ -114,7 +121,7 @@ const Navbar = () => {
             CONTACT US
           </NavLink>
           <NavLink
-            to="/forex-expo"
+            to="/forex-expo-dubai"
             className={({ isActive }) =>
               `px-[15px] py-0 hover:text-white hover:bg-primary duration-300 ${
                 isActive ? "bg-primary text-white" : "text-white"
@@ -129,7 +136,7 @@ const Navbar = () => {
               BtnLink="https://fundedlakedashboard.propaccount.com/en/sign-in"
             />
             <SecondaryButton
-              BtnText="Signup no"
+              BtnText="Signup now"
               BtnLink="https://fundedlakedashboard.propaccount.com/en/sign-up"
             />
           </div>

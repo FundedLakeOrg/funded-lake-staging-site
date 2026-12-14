@@ -18,7 +18,7 @@ html,body{background-color:var(--flx-bg)}
 .flx-inner-pages :is(p,.text-gray-300){color:#dbe7ef}
 .flx-inner-pages .text-gray-400{color:#9eb5c6}
 .flx-inner-pages .faq-tabs [role="tablist"]{border:1px solid var(--flx-line)!important;background:#08131f}
-.flx-inner-pages .faq-tabs [role="tab"]{background:transparent;border:1px solid transparent;color:#fff;border-radius:9px!important;cursor:pointer}
+.flx-inner-pages .faq-tabs [role="tab"]{background:transparent;border:1px solid transparent;color:#fff;border-radius:999px!important;cursor:pointer}
 .flx-inner-pages .faq-tabs [role="tab"]:hover{background:#103b50;border-color:#28748a}
 .flx-inner-pages .faq-tabs [role="tab"][aria-selected="true"]{background:var(--flx-cyan)!important;color:#03101c!important;border-color:#15d5f8}
 .flx-inner-pages :is(input:not([type="checkbox"]):not([type="radio"]),textarea,select){background:#06101d;color:#fff;border:1px solid #375a73;box-shadow:none;color-scheme:dark}

@@ -1,8 +1,24 @@
 import { useEffect, useState } from "react";
 import { X } from "lucide-react";
 
+const OFFER_SESSION_KEY = "fundedlake:offer:WINTERGOLD26:seen";
+
 export default function BlackFridayPopup() {
-  const [open, setOpen] = useState(true);
+  const [open, setOpen] = useState(() => {
+    try {
+      return window.sessionStorage.getItem(OFFER_SESSION_KEY) !== "1";
+    } catch {
+      return true;
+    }
+  });
+  useEffect(() => {
+    if (!open) return;
+    try {
+      window.sessionStorage.setItem(OFFER_SESSION_KEY, "1");
+    } catch {
+      // Keep the offer usable when browser storage is unavailable.
+    }
+  }, [open]);
   const [copied, setCopied] = useState(false);
   useEffect(() => {
     if (!copied) return;

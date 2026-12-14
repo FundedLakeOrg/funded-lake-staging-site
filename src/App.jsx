@@ -12,6 +12,8 @@ import ScrollToTopButton from "./Components/ScrollToTopButton";
 import TopBar from "./Components/TopBar";
 import BlackFridayPopup from "./Components/BlackFridayPopup";
 
+import "./brand-colors.css";
+
 function App() {
   return (
     <Router>      
@@ -24,10 +26,10 @@ function App() {
         <div className="mx-auto">
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/who-we-are" element={<WhoWeAre />} />
-            <Route path="/faqs" element={<Faq />} />
-            <Route path="/contact-us" element={<ContactUS />} />
-            <Route path="/forex-expo-dubai" element={<ForexExpro />} />
+            <Route path="/who-we-are" element={<div className="flx-inner-pages"><WhoWeAre /></div>} />
+            <Route path="/faqs" element={<div className="flx-inner-pages"><Faq /></div>} />
+            <Route path="/contact-us" element={<div className="flx-inner-pages"><ContactUS /></div>} />
+            <Route path="/forex-expo-dubai" element={<div className="flx-inner-pages"><ForexExpro /></div>} />
           </Routes>
         </div>
         <Footer />

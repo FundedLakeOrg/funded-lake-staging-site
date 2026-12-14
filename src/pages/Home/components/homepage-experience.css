@@ -133,3 +133,8 @@ body:has(.flx-home) .flx-footer li a::before{content:"›";color:#00c4f4;font-we
 .flx-home .flx-futures .funded{background:linear-gradient(135deg,#103b50 0%,#0a293b 65%,#092334 100%);border:1px solid #00c4f4;box-shadow:inset 0 1px 0 #ffffff0d,0 0 20px #00c4f40c}
 .flx-home .flx-futures .funded h3,.flx-home .flx-futures .funded h3 span{color:#00c4f4}
 .flx-home .flx-futures .funded hr{background:#28748a;border-color:#28748a}
+
+/* Funded / Instant Funding column highlight for every Forex program. */
+.flx-home .flx-rules thead th:last-child{background:linear-gradient(135deg,#164b60,#103b50);color:#00c4f4;border-left:1px solid #28748a}
+.flx-home .flx-rules tbody td:last-child{background:linear-gradient(135deg,#103b50,#0a293b);border-left:1px solid #28748a;border-bottom-color:#28748a}
+.flx-home .flx-rules tbody td:last-child .flx-info{color:#76c6d8}

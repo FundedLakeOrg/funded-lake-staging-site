@@ -128,3 +128,8 @@ body:has(.flx-home) .flx-footer li a::before{content:"›";color:#00c4f4;font-we
 .flx-home .flx-futures .ico_creative_btn{background:#00c4f4;border:1px solid #15d5f8;border-radius:9px;color:#03101c;min-height:56px}
 .flx-home .flx-futures .ico_creative_btn .btn-shadow,.flx-home .flx-futures .ico_creative_btn .btn-side-dot{display:none}
 .flx-home .flx-futures .ico_creative_btn svg{fill:#03101c}
+
+/* Distinguish the funded stage while retaining the navy/cyan palette. */
+.flx-home .flx-futures .funded{background:linear-gradient(135deg,#103b50 0%,#0a293b 65%,#092334 100%);border:1px solid #00c4f4;box-shadow:inset 0 1px 0 #ffffff0d,0 0 20px #00c4f40c}
+.flx-home .flx-futures .funded h3,.flx-home .flx-futures .funded h3 span{color:#00c4f4}
+.flx-home .flx-futures .funded hr{background:#28748a;border-color:#28748a}

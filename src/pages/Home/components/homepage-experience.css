@@ -138,3 +138,19 @@ body:has(.flx-home) .flx-footer li a::before{content:"›";color:#00c4f4;font-we
 .flx-home .flx-rules thead th:last-child{background:linear-gradient(135deg,#164b60,#103b50);color:#00c4f4;border-left:1px solid #28748a}
 .flx-home .flx-rules tbody td:last-child{background:linear-gradient(135deg,#103b50,#0a293b);border-left:1px solid #28748a;border-bottom-color:#28748a}
 .flx-home .flx-rules tbody td:last-child .flx-info{color:#76c6d8}
+
+/* Compact mobile rhythm while keeping controls and copy readable. */
+@media(max-width:767px){
+.flx-hero{padding-top:92px;padding-bottom:170px}
+.flx-hero-art{height:235px}
+.flx-hero-description{margin:18px 0}
+.flx-hero-chips{margin:16px 0 20px}
+.flx-hero-offer{margin-top:16px}
+.flx-how{padding-top:20px;padding-bottom:30px}
+.flx-section-title{margin-bottom:22px}
+.flx-step-grid{gap:12px}
+.flx-small-card{padding:18px}
+.flx-pricing{padding-bottom:22px}
+.flx-stats{padding-bottom:28px}
+.flx-why{padding-bottom:30px}
+}

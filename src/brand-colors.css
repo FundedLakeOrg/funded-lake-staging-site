@@ -31,9 +31,9 @@ html,body{background-color:var(--flx-bg)}
 .ico_creative_btn :is(.btn-shadow,.btn-side-dot){display:none}
 .ico_creative_btn svg{fill:#03101c}
 .ico_creative_btn:hover{filter:brightness(1.12)}
-nav .Btn{background:linear-gradient(125deg,#103b50,#0a293b);border-color:#28748a;color:#fff}
-nav .Btn::before{display:none}
-nav .Btn:hover{background:#164b60;border-color:#00c4f4}
+nav .Btn.Btn{background:linear-gradient(125deg,#103b50,#0a293b);border-color:#28748a;color:#fff}
+nav .Btn.Btn::before{display:none}
+nav .Btn.Btn:hover{background:#164b60;border-color:#00c4f4}
 .flx-footer{background:#06080e;border-top:1px solid #24465e}
 .flx-footer p,.flx-footer li{color:#cbd7e1}
 .flx-footer a:hover{color:#00c4f4}

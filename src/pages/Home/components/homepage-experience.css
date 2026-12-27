@@ -154,3 +154,11 @@ body:has(.flx-home) .flx-footer li a::before{content:"›";color:#00c4f4;font-we
 .flx-stats{padding-bottom:28px}
 .flx-why{padding-bottom:30px}
 }
+
+/* Keep both hero actions together, with the challenge as the primary action. */
+.flx-hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;max-width:680px}
+.flx-home .flx-hero-actions .flx-button{font-size:14px;padding:15px 20px;gap:10px}
+.flx-home .flx-discord-button{background:linear-gradient(125deg,#103b50,#08131f);color:#fff;border-color:#28748a;box-shadow:inset 0 1px 0 #ffffff0d}
+.flx-discord-button svg{color:#00c4f4;flex-shrink:0}
+.flx-home .flx-discord-button:hover{border-color:#00c4f4;background:#103b50}
+@media(max-width:767px){.flx-hero-actions{flex-direction:column;align-items:stretch;gap:10px}.flx-home .flx-hero-actions .flx-button{width:100%;min-height:48px;padding:12px 16px}}

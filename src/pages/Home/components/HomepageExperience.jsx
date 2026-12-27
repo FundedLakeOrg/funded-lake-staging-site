@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { ArrowRight, CheckCircle2, Clock3, Headphones, Info, Layers3, Zap } from "lucide-react";
 import FutureStandardProPriceTab from "./FutureStandardProPriceTab";
 import data from "./homepage-data.json";
+import { FaDiscord } from "react-icons/fa";
 import "./homepage-experience.css";
 
 const steps = [
@@ -89,7 +90,10 @@ export default function HomepageExperience() {
         <h1 id="flx-hero-title"><span>Your Skills.</span><span>Our Capital.</span><span>Your Profits.</span></h1>
         <p className="flx-hero-description">Take on a trading challenge with up to $400,000 in simulated capital. Keep up to 90% of your profits.</p>
         <ul className="flx-hero-chips">{["No time limits", "Flexible account sizes", "Clear trading rules"].map(t => <li key={t}><CheckCircle2 size={16} aria-hidden="true" />{t}</li>)}</ul>
-        <a className="flx-button flx-hero-button" href="#choose-your-challenge">Choose Your Challenge<ArrowRight size={18} aria-hidden="true" /></a>
+        <div className="flx-hero-actions">
+          <a className="flx-button flx-hero-button" href="#choose-your-challenge">Choose Your Challenge<ArrowRight size={18} aria-hidden="true" /></a>
+          <a className="flx-button flx-discord-button" href="https://discord.gg/vDSnjmxndy" target="_blank" rel="noopener noreferrer"><FaDiscord size={21} aria-hidden="true" />Join Our Discord Community</a>
+        </div>
         <p className="flx-hero-offer">December offer · Code <strong>WINTERGOLD26</strong></p>
       </div>
     </section>

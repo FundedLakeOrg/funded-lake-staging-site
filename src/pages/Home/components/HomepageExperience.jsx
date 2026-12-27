@@ -99,7 +99,7 @@ export default function HomepageExperience() {
     </section>
     <Pricing />
     <section className="flx-stats flx-container" aria-label="FundedLake in numbers">
-      <div className="flx-stats-card">{[["7,500+", "Active Traders"], ["25+", "Countries"], ["$650K+", "Payouts Processed"]].map(([number, label]) => <div key={label}><strong>{number}</strong><span>{label}</span></div>)}</div>
+      <div className="flx-stats-card">{[["11K+", "Active Traders"], ["32+", "Countries"], ["$1M+", "Payouts Processed"]].map(([number, label]) => <div key={label}><strong>{number}</strong><span>{label}</span></div>)}</div>
     </section>
     <section className="flx-why flx-container" id="why-choose-us" aria-labelledby="flx-why-title">
       <Title id="flx-why-title">Why Choose Us</Title>
